@@ -14,8 +14,10 @@ public class Mascota {
     }
 
     public void actualizarPeso(){
+        System.out.println("Ingresa el nuevo peso");
 
     }
+
 
     public void mostrarFicha(){
         System.out.println("Nombre: "+nombre+"\nEspecie: "+especie+"\nEdad: "+edad+"\nPeso: "+peso);
